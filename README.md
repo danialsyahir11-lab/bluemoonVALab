@@ -1,4 +1,4 @@
-# BlueMoon: 2021 — System Hacking Walkthrough
+# BlueMoon: System Hacking Walkthrough
 
 ## Student & Assignment Details
 | Field | Details |
@@ -6,10 +6,10 @@
 | **Student Name** | Ahmad Danial Syahir |
 | **Student ID** | 52215125330 |
 | **Class** | LO BO4 |
-| **Machine Name** | BlueMoon: 2021 (VulnHub) |
+| **Machine Name** | BlueMoon:(VulnHub) |
 | **Author** | Kirthik-[H4ck3r] |
 | **Target IP** | `192.168.56.103` |
-| **OS / Kernel** | Debian Linux (`4.19.0-14-amd64`) |
+| **OS / Kernel** | KALI Linux  |
 | **Objective** | Obtain `root` access and capture `root.txt` |
 
 ---
